@@ -1,5 +1,5 @@
 # Set the base image
-FROM ghcr.io/linuxserver/baseimage-alpine:3.24@sha256:9ef3f082b77939b6720b3f25a061029f30f07c4bedf5f428d905aa4d53888e4f
+FROM ghcr.io/linuxserver/baseimage-alpine:3.25@sha256:3f24289803ab07ed1a6326031e1580dd8ee3770b0f4731d3b75e3549805202fa
 
 # Set the maintainer
 LABEL maintainer="GhostWriters"
